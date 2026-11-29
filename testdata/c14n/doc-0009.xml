@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- before -->
+<?pi before?>
+<xé xml:lang=""><xé><b:item xmlns:b="urn:a" xmlns:q="http://example.com/c" z="a &amp; b" xml:lang="de"><e id="quote &quot; and ' apos" q:k="line
+break" b:id="]]" Id="target"><xé xmlns="http://example.com/c" xmlns:b="urn:a" xml:lang="de"></xé><!-- c a-b --></e><?pi ?>line
+break</b:item><!-- c a-b --></xé></xé>
+<!-- after -->

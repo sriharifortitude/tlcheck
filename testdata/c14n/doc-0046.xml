@@ -1,0 +1,4 @@
+<!-- before -->
+<?pi before?>
+<xé id="quote &quot; and ' apos" a="a &amp; b"><!-- c é --><a:item xmlns:a="http://example.com/c" a:id="]]" id="line&#xA;break" lang="" xml:lang="en"><item id="  spaces  " a:id="quote &quot; and ' apos" Id="target"><xé a:id="plain" z="quote &quot; and ' apos" xml:lang=""><n></n>plain<?pi ?></xé><a:item xml:lang=""><e id="quote &quot; and ' apos" a:z="quote &quot; and ' apos"/><![CDATA[x > y]]><!-- c a-b --></a:item>a &amp; b</item><n xmlns="http://example.com/c" a="  spaces  " xml:lang=""/></a:item><item z="cr&#xD;"><p:e xmlns:p="http://example.com/c" a="" xml:lang="en"><p:xé xml:lang="de"><!-- c a-b --></p:xé></p:e><q:xé xmlns:q="http://example.com/c" q:k="a &amp; b" q:z="quote &quot; and ' apos" xml:space="preserve"><a:n xmlns:a="urn:a" xmlns:q="urn:b" a:z="plain" q:k="line
+break" q:z=""><![CDATA[x > y]]>  spaces  x &lt; y &gt; z</a:n></q:xé></item></xé>

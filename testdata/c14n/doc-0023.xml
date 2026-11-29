@@ -1,0 +1,2 @@
+<xé xmlns="http://example.com/c">été 中文 😀x &lt; y &gt; z<xé lang="a &amp; b"><n xmlns="http://example.com/c" z="x &lt; y > z"></n><e a="plain" k="plain" z="plain" xml:lang="de"><![CDATA[<b>&amp;]]><item id="quote &quot; and ' apos" a="x &lt; y > z">quote " and ' apos</item><xé xml:lang="en"><xé Id="target"/><!-- c x --><item k="" id="quote &quot; and ' apos" lang="  spaces  "/></xé></e></xé></xé>
+<!-- after -->

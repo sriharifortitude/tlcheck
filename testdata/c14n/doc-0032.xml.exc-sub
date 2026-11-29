@@ -1,0 +1,1 @@
+<e xmlns:a="urn:a" Id="target" a="plain" xml:lang="en" a:id="tab here"><a:n>plain<item a:k="  spaces  "></item></a:n><item a="tab&#x9;here" xml:lang="" a:z="a &amp; b">cr&#xD;<item xml:lang=""></item></item></e>

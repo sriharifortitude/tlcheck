@@ -1,0 +1,1 @@
+<b:n xmlns:b="urn:a" xmlns:q="http://example.com/c" Id="target" k="cr&#xD;" lang="a &amp; b" q:lang="line break">&lt;b&gt;&amp;amp;<q:n k="a &amp; b">  spaces  <a:xé xmlns:a="urn:a" q:k="line break"></a:xé></q:n><item a="cr&#xD;" id="plain"><b:n xmlns:a="urn:b" k="]]" z="" a:id="plain"></b:n></item></b:n>

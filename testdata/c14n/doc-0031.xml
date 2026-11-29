@@ -1,0 +1,6 @@
+<!-- before -->
+<?pi before?>
+<p:item xmlns:p="urn:b" xmlns:b="http://example.com/c" lang="plain"><q:item xmlns:b="urn:b" xmlns:q="http://example.com/c" b:z="cr&#xD;" p:id="line
+break" z="a &amp; b"><b:n xmlns:b="urn:a" lang="a &amp; b" k="cr&#xD;" q:lang="line
+break" Id="target"><![CDATA[<b>&amp;]]><q:n xmlns:p="urn:b" xmlns:a="urn:a" k="a &amp; b">  spaces  <a:xé xmlns:b="urn:b" xmlns="urn:d#x" q:k="line
+break"/></q:n><item xmlns:p="urn:b" xmlns:q="http://example.com/c" id="plain" a="cr&#xD;"><b:n xmlns:a="urn:b" z="" a:id="plain" k="]]"></b:n><!-- c x --></item></b:n>tab	here<b:n xmlns:p="urn:d#x" xmlns="http://example.com/c" k="quote &quot; and ' apos">cr&#xD;<e b:a="x &lt; y > z" k="  spaces  "><n xmlns:a="http://example.com/c" xmlns:b="urn:b" a:z="]]" a="plain" xml:lang=""></n>cr&#xD;</e><q:item xmlns:a="urn:d#x" a="tab&#x9;here"><?pi data?><xé p:z="line&#xA;break"></xé><?pi data?></q:item></b:n></q:item><xé xmlns:q="urn:b" xmlns:a="http://example.com/c" z="a &amp; b" k="  spaces  " xml:lang="de">]]<![CDATA[plain]]><!-- c a-b --></xé>x &lt; y &gt; z</p:item>

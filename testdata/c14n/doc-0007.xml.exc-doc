@@ -1,0 +1,2 @@
+<?pi before?>
+<a:e xmlns:a="urn:b" id="]]" k="a &amp; b"><item>a &amp; b</item><a:xé a="" lang="été 中文 😀"><a:n><item z="quote &quot; and ' apos" a:k="x &lt; y > z">x &gt; y<?pi a b?></item>plain<q:e xmlns:b="http://example.com/c" xmlns:q="urn:d#x" b:a="x &lt; y > z"></q:e></a:n><a:n xmlns:p="http://example.com/c" k="  spaces  " z="a &amp; b" p:id="  spaces  ">  spaces  </a:n><item Id="target" k="tab here" xml:lang="de"><a:n xmlns:b="http://example.com/c" b:lang="]]" xml:space="preserve"></a:n></item></a:xé><a:e id="x &lt; y > z" k="]]" a:id="plain"><?pi?></a:e></a:e>

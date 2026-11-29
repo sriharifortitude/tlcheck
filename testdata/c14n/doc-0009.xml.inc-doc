@@ -1,0 +1,3 @@
+<?pi before?>
+<xé xml:lang=""><xé><b:item xmlns:b="urn:a" xmlns:q="http://example.com/c" z="a &amp; b" xml:lang="de"><e Id="target" id="quote &quot; and ' apos" q:k="line break" b:id="]]"><xé xmlns="http://example.com/c" xml:lang="de"></xé></e><?pi?>line
+break</b:item></xé></xé>

@@ -1,0 +1,1 @@
+<e xml:lang="de" xml:space="preserve"><!-- c x --><![CDATA[x > y]]><e xmlns:a="urn:b" a:a="a &amp; b">x &lt; y &gt; z<a:e xmlns:a="urn:a" xmlns:q="urn:b" xml:space="preserve" Id="target"><![CDATA[<b>&amp;]]></a:e></e></e>

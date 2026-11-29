@@ -1,0 +1,2 @@
+<b:item xmlns="" xmlns:b="http://example.com/c" k="]]" z="x &lt; y > z" a="line&#xA;break"><item xmlns:p="http://example.com/c" p:lang="x &lt; y > z" a="" xml:lang="en"><item xmlns:a="http://example.com/c" p:id="" Id="target">x &lt; y &gt; z<b:n id=""><n xmlns:q="urn:b" p:k="été 中文 😀" lang="line
+break" xml:space="preserve"/><!-- c x --><xé xmlns:p="http://example.com/c" id="" xml:lang=""/></b:n><b:item xmlns:a="urn:d#x"/></item></item><e>plain</e></b:item>

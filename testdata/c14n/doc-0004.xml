@@ -1,0 +1,4 @@
+<xé xmlns="http://example.com/c" xmlns:a="urn:b" id="line
+break" z="tab&#x9;here"><q:xé xmlns:q="urn:b"><item xmlns="http://example.com/c" z="quote &quot; and ' apos" id="plain" xml:lang="" Id="target">été 中文 😀</item><item xmlns:q="http://example.com/c" a:k="line
+break" a:z="été 中文 😀"><n xmlns:p="urn:b"><a:xé xmlns:q="urn:b"></a:xé><![CDATA[x > y]]><a:e xml:lang=""></a:e></n><item id="  spaces  " a:k="été 中文 😀"><q:item a="line&#xA;break"/></item></item></q:xé><![CDATA[x > y]]></xé>
+<!-- after -->

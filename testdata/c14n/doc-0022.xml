@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n xmlns="http://example.com/c" k="line&#xA;break" lang="]]" xml:space="preserve"><q:n xmlns:q="urn:a" xmlns:b="urn:b" b:z="x &lt; y > z" xml:lang="">a &amp; b</q:n><a:n xmlns:a="urn:b" xmlns="urn:d#x" a="été 中文 😀"><![CDATA[<b>&amp;]]><a:xé xmlns:a="http://example.com/c" a:z="" Id="target"></a:xé></a:n>quote " and ' apos</n>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item lang="x &lt; y > z" a="  spaces  " k="plain" xml:lang="en"><b:item xmlns="urn:a" xmlns:b="http://example.com/c" k="a &amp; b"><item xmlns:a="urn:a" z="cr&#xD;" xml:space="preserve" Id="target"/></b:item></item>
+<!-- after -->

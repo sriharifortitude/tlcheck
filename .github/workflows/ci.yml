@@ -1,0 +1,117 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    # The Member States' lists change every few weeks; verify them all each Monday.
+    - cron: '17 5 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: vet, staticcheck, tests, the README's examples (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go install honnef.co/go/tools/cmd/staticcheck@v0.8.1 && staticcheck ./...
+      - run: go test -count=1 ./...
+      - run: go test -race -count=1 ./...
+        if: runner.os == 'Linux'
+      - run: go build -o bin/ ./cmd/tlcheck
+      - name: the README's examples must be what the binary prints
+        run: |
+          PY=$(command -v python3 || command -v python)
+          "$PY" scripts/check_readme.py bin/tlcheck
+
+  java:
+    name: canonicalization of 400 documents, byte for byte against Java
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+      - run: java -version
+      - run: python3 scripts/gen_c14n_docs.py gen 400
+      - run: |
+          mkdir java
+          java --add-exports java.xml.crypto/com.sun.org.apache.xml.internal.security=ALL-UNNAMED \
+               --add-exports java.xml.crypto/com.sun.org.apache.xml.internal.security.c14n=ALL-UNNAMED \
+               scripts/JavaC14N.java java gen/*.xml
+      - run: go test -count=1 -v -run TestGenerated ./internal/c14n
+        env:
+          TLCHECK_GEN: ${{ github.workspace }}/gen
+          TLCHECK_GEN_JAVA: ${{ github.workspace }}/java
+
+  lists:
+    name: every trusted list in force, verified, and against Java
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+      - run: python3 scripts/fetch_lists.py lists
+      - name: Java verifies them, and gives the bytes it digested
+        run: |
+          mkdir java
+          DUMP=java java scripts/JavaTL.java lists/*.xml
+      - run: go test -count=1 -v -run 'TestCorpus|TestJavaCorpus|TestMemberLists' ./...
+        env:
+          TLCHECK_CORPUS: ${{ github.workspace }}/lists
+          TLCHECK_JAVA: ${{ github.workspace }}/java
+
+  fuzz:
+    name: fuzz the XML parser
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+      - run: go test -run '^$' -fuzz '^FuzzParse$' -fuzztime 120s ./internal/xmltree
+
+  secrets:
+    name: credsweep over the full commit history
+    runs-on: ubuntu-latest
+    steps:
+      # A shallow clone would let credsweep report a false all-clear.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
+        with:
+          go-version-file: go.mod
+      - run: go install github.com/sriharifortitude/credsweep/cmd/credsweep@v0.1.5
+      - run: credsweep scan .

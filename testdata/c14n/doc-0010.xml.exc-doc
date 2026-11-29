@@ -1,0 +1,2 @@
+<p:xé xmlns:p="urn:d#x" k="  spaces  " p:a="quote &quot; and ' apos"><?pi?><p:n></p:n><p:item><n xmlns="urn:d#x" xmlns:p="http://example.com/c" Id="target" a="plain" z="a &amp; b" p:k="cr&#xD;"><n z="été 中文 😀"><a:n xmlns:a="urn:a" xmlns:b="http://example.com/c" k="a &amp; b" lang="été 中文 😀" b:a="quote &quot; and ' apos"></a:n></n><n a="]]" xml:lang="de"></n>line
+break</n>tab	here<e id="quote &quot; and ' apos"></e></p:item></p:xé>

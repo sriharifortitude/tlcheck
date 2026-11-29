@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- before -->
+<?pi before?>
+<n xmlns:p="urn:d#x" xmlns:a="urn:d#x"><a:xé xmlns="urn:b" xml:space="preserve"><xé id="plain" a:k="tab&#x9;here" Id="target">tab	here</xé><xé xmlns:b="urn:d#x" xmlns="" lang="plain" a:id="x &lt; y > z" a:k="  spaces  "><b:item p:z="]]"><e xml:space="preserve"></e><item xml:lang=""/><a:n id="line&#xA;break" lang="plain" a:id="a &amp; b" xml:space="preserve"/></b:item><![CDATA[x > y]]><n xml:space="preserve"><e xmlns="urn:d#x" xmlns:p="urn:d#x" a="tab&#x9;here" p:k="line&#xA;break" lang="plain"/><item k="quote &quot; and ' apos" z="été 中文 😀"></item><?pi data?></n></xé></a:xé><![CDATA[x > y]]><xé a:z="" p:k="]]" lang="cr&#xD;"><a:item p:id="  spaces  " id="quote &quot; and ' apos" xml:space="preserve"><n k="cr&#xD;" xml:lang=""><a:xé z="a &amp; b" id="" lang="quote &quot; and ' apos"/></n></a:item><p:n k="  spaces  " lang="  spaces  "/>plain</xé></n>
+<!-- after -->

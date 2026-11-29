@@ -1,0 +1,2 @@
+<?pi before?>
+<item xmlns="urn:a" id="quote &quot; and ' apos"><n lang="a &amp; b" z="quote &quot; and ' apos">&lt;b&gt;&amp;amp;<?pi data?><item Id="target" z="a &amp; b">x &gt; y</item></n></item>

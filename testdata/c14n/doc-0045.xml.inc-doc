@@ -1,0 +1,3 @@
+<xé z="cr&#xD;">plain<b:item xmlns:b="http://example.com/c" a="line&#xA;break" lang="a &amp; b"><b:e Id="target" id="plain" k="été 中文 😀" b:k="cr&#xD;"></b:e><item><?pi data?>line
+break<q:item xmlns="urn:a" xmlns:q="urn:b" b:a="  spaces  " xml:space="preserve" q:lang="">line
+break<?pi data?></q:item></item></b:item></xé>

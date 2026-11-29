@@ -1,0 +1,2 @@
+<xé xmlns:p="http://example.com/c"><e xmlns:q="urn:b" k="x &lt; y > z"></e>line
+break<q:e xmlns="urn:b" xmlns:q="http://example.com/c" q:z="]]" k="  spaces  "><p:xé xmlns:p="http://example.com/c" q:id="été 中文 😀" Id="target"><item xmlns:b="urn:b" xmlns:p="urn:b"><?pi ?><p:item xmlns:a="http://example.com/c" xmlns:p="urn:d#x" z="]]"/></item></p:xé></q:e></xé>

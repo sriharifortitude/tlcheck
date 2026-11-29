@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- before -->
+<?pi before?>
+<item xmlns="urn:a" id="quote &quot; and ' apos"><n lang="a &amp; b" z="quote &quot; and ' apos"><![CDATA[<b>&amp;]]><?pi data?><item z="a &amp; b" Id="target"><![CDATA[x > y]]></item></n></item>

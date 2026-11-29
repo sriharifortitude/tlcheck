@@ -1,0 +1,1 @@
+<xé xmlns="http://example.com/c">été 中文 😀x &lt; y &gt; z<xé lang="a &amp; b"><n z="x &lt; y > z"></n><e a="plain" k="plain" z="plain" xml:lang="de">&lt;b&gt;&amp;amp;<item a="x &lt; y > z" id="quote &quot; and ' apos">quote " and ' apos</item><xé xml:lang="en"><xé Id="target"></xé><item id="quote &quot; and ' apos" k="" lang="  spaces  "></item></xé></e></xé></xé>

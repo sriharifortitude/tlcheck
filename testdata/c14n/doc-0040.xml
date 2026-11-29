@@ -1,0 +1,1 @@
+<item xml:lang="en"><q:item xmlns:q="http://example.com/c" lang="a &amp; b" xml:lang="en"/><n lang="a &amp; b"><!-- c a-b --><![CDATA[<b>&amp;]]><b:n xmlns="urn:d#x" xmlns:b="urn:d#x" a="tab	here" b:lang="quote &quot; and ' apos" xml:space="preserve" Id="target"/></n></item>

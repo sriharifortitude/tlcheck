@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xé xmlns:a="urn:a" xml:lang=""><!-- c é --><n xmlns="urn:a" a:k="quote &quot; and ' apos" lang="cr&#xD;"><a:item z="]]" a="a &amp; b" Id="target"><xé xml:lang="de"><![CDATA[<b>&amp;]]><![CDATA[<b>&amp;]]></xé>a &amp; b<p:e xmlns:p="http://example.com/c" a:a="" a:k="line&#xA;break"><xé xmlns:a="urn:b" xmlns:q="urn:a" z="a &amp; b" xml:lang=""></xé><p:item xml:lang=""/></p:e></a:item><e a:id="  spaces  " k="quote &quot; and ' apos" a="plain"><n id="quote &quot; and ' apos" z="cr&#xD;"><?pi data?><b:xé xmlns:b="urn:a" b:lang="plain" xml:space="preserve"></b:xé><a:xé id="x &lt; y > z"/></n><a:n xmlns:b="urn:d#x" b:id="cr&#xD;" id="a &amp; b"></a:n></e><!-- c a-b --></n></xé>
+<!-- after -->

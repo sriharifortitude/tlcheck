@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<e xmlns:a="http://example.com/c" a:id="cr&#xD;" id="line
+break" k="cr&#xD;"><a:e xmlns:b="urn:a" k="]]" xml:lang="en"><b:n xmlns:b="urn:a" xmlns:a="http://example.com/c" lang="x &lt; y > z" id="]]" Id="target"><?pi ?></b:n></a:e><a:xé xmlns:a="urn:b" id="  spaces  " z="line
+break" a:k="cr&#xD;">plainété 中文 😀<q:e xmlns:q="urn:a" xmlns:b="urn:a" b:a="quote &quot; and ' apos"/></a:xé><xé xmlns="urn:b" a="quote &quot; and ' apos"><a:e xmlns:q="urn:b" a="été 中文 😀" z="cr&#xD;"><![CDATA[<b>&amp;]]><?pi a b?></a:e></xé></e>
+<!-- after -->

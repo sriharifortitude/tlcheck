@@ -1,0 +1,3 @@
+<!-- before -->
+<?pi before?>
+<item xmlns:q="urn:a"><xé id="été 中文 😀" k="x &lt; y > z" q:z="été 中文 😀"><item xmlns="urn:a" q:a="été 中文 😀" k="a &amp; b"/></xé><item id="plain" q:z="  spaces  " q:a="]]"><e xmlns="urn:a" a="">x &lt; y &gt; z<b:e xmlns="urn:a" xmlns:b="urn:a"><?pi data?><item Id="target"/><![CDATA[x > y]]></b:e><!-- c a-b --></e></item><?pi data?></item>

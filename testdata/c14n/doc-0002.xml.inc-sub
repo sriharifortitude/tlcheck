@@ -1,0 +1,1 @@
+<q:e xmlns:b="urn:d#x" xmlns:q="urn:b" Id="target"><q:e xmlns:b="http://example.com/c" z="plain"></q:e><q:e id="x &lt; y > z" b:lang="]]"></q:e><b:n k="a &amp; b" lang="plain" q:k=""></b:n></q:e>

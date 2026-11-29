@@ -1,0 +1,2 @@
+<xé><q:n xmlns:q="urn:a" xmlns:b="http://example.com/c" lang="x &lt; y > z" b:lang="x &lt; y > z"><q:n b:id="]]" lang="plain" Id="target"><b:item id="a &amp; b">plain</b:item>x &lt; y &gt; z<n a="x &lt; y > z"><e xmlns:b="urn:a" xmlns:a="urn:b"></e><b:n xmlns="urn:b" b:k="quote &quot; and ' apos" lang="plain" q:a="plain"/><item xml:lang="de"></item></n></q:n><!-- c x --></q:n><e k="line
+break" lang="été 中文 😀" a="tab&#x9;here"></e><![CDATA[plain]]></xé>

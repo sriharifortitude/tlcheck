@@ -1,0 +1,1 @@
+<item xmlns:a="http://example.com/c" xmlns:q="urn:a" Id="target" k="cr&#xD;" a:a="été 中文 😀" q:k="été 中文 😀">&lt;b&gt;&amp;amp;<q:n xml:lang="" xml:space="preserve"><a:e></a:e><q:xé q:lang="  spaces  "></q:xé></q:n></item>

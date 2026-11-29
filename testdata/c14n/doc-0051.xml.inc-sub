@@ -1,0 +1,2 @@
+<a:item xmlns:a="urn:d#x" xmlns:b="urn:a" Id="target" id="tab here" lang="a &amp; b" xml:lang="de">&lt;b&gt;&amp;amp;plain<item xmlns:p="urn:a" p:z="quote &quot; and ' apos" a:k="tab here"><?pi?>line
+break</item></a:item>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- before -->
+<?pi before?>
+<n>a &amp; b<xé><b:e xmlns:b="http://example.com/c" k="x &lt; y > z" Id="target"/><q:item xmlns:q="http://example.com/c" q:k="line
+break" a="]]" id="plain"><e xmlns="http://example.com/c" z="a &amp; b"></e><q:e id="cr&#xD;" q:id="été 中文 😀" xml:lang=""><xé xmlns:b="urn:b" xmlns:p="urn:d#x" a="a &amp; b" lang="tab&#x9;here" q:z="a &amp; b"></xé></q:e>tab	here</q:item><!-- c é --></xé></n>

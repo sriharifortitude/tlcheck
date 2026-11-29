@@ -1,0 +1,1 @@
+<q:n xmlns:b="http://example.com/c" xmlns:q="urn:a" Id="target" lang="plain" b:id="]]"><b:item id="a &amp; b">plain</b:item>x &lt; y &gt; z<n a="x &lt; y > z"><e></e><b:n lang="plain" b:k="quote &quot; and ' apos" q:a="plain"></b:n><item xml:lang="de"></item></n></q:n>

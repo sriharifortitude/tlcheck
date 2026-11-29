@@ -1,0 +1,1 @@
+<e xml:lang="de" xml:space="preserve">x &gt; y<e xmlns:a="urn:b" a:a="a &amp; b">x &lt; y &gt; z<a:e xmlns:a="urn:a" Id="target" xml:space="preserve">&lt;b&gt;&amp;amp;</a:e></e></e>
